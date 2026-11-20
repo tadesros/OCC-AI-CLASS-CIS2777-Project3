@@ -35,15 +35,17 @@ def generate_once(
 def main() -> None: 
     # ---------------------------- 
     # SETTINGS YOU MAY EDIT 
-
     # ---------------------------- 
     model = "llama3:8b" 
  
-    prompt = ( 
+    prompt = (
         "Write a short, vivid product description (120–180 words) for a "
-        "fictional snack called \"Midnight Maple Pretzel Bites.\" "
-        "Include 3 sensory details and end with a one-sentence tagline."
-    ) 
+        "fictional snack called \"Midnight Maple Pretzel Bites.\"\n\n"
+        "Include:\n"
+        "- At least three sensory details (taste, texture, smell, sound, or appearance)\n"
+        "- A consistent, engaging tone\n"
+        "- A single-sentence tagline at the end"
+    )
  
     settings = [ 
         {"label": "low_variation", "temperature": 0.2, "top_p": 0.9}, 
